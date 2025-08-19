@@ -154,7 +154,7 @@ export default function Navbar() {
 
           {/* Call-to-action */}
           <a
-            href="/book"
+            href="/contact"
             className="bg-yellow-400 text-[#002452] font-semibold px-2 sm:px-4 py-1 rounded-md hover:bg-yellow-500 transition text-xs sm:text-sm"
           >
             <span className="hidden sm:inline">Book a Consultation</span>
@@ -579,7 +579,7 @@ export default function Navbar() {
             >
               Contact
             </a>
-            <a href="/book" className="hover:text-yellow-400 transition-colors">
+            <a href="/contact" className="hover:text-yellow-400 transition-colors">
               Book Now
             </a>
           </div>
